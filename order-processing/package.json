@@ -1,0 +1,13 @@
+{
+  "name": "order-processing-service",
+  "version": "1.0.0",
+  "description": "Order processing service for Figgy Food Delivery",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.3.0",
+    "@google-cloud/firestore": "^7.7.0",
+    "axios": "^1.6.8"
+  },
+  "author": "",
+  "license": "ISC"
+}

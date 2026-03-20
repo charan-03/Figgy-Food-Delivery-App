@@ -1,0 +1,17 @@
+{
+  "name": "user-service",
+  "version": "1.0.0",
+  "description": "User service for Figgy Food Delivery",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.7.0",
+    "@google-cloud/pubsub": "^4.3.3",
+    "express": "^4.19.2",
+    "uuid": "^9.0.1"
+  },
+  "author": "",
+  "license": "ISC"
+}

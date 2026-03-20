@@ -1,0 +1,13 @@
+{
+  "name": "delivery-service",
+  "version": "1.0.0",
+  "description": "Delivery service for Figgy Food Delivery",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/functions-framework": "^3.3.0",
+    "@google-cloud/firestore": "^7.7.0",
+    "@google-cloud/tasks": "^5.3.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
